@@ -6,7 +6,6 @@
 
 * [Commands](https://github.com/XZot1K/PhysicsToGo/wiki/commands)
 * [Permissions](https://github.com/XZot1K/PhysicsToGo/wiki/permissions)
-* [Configuration](https://github.com/XZot1K/PhysicsToGo/wiki/configuration)
 * [Plugin Logistics](https://github.com/XZot1K/PhysicsToGo/wiki/plugin-logistics)
 
 **Advanced Help**
