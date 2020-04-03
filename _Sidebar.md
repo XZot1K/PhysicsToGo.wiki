@@ -9,5 +9,5 @@
 
 **I Need Help!**
 
-* [FAQ](https://github.com/XZot1K/DisplayShops/wiki/faq)
+* [FAQ](https://github.com/XZot1K/PhysicsToGo/wiki/faq)
 * [Contact](https://discord.gg/pzAsqsZ)
